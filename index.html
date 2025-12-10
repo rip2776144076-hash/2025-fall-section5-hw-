@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="#">Home</a> |
+    <a href="html/resume.html">Resume</a> |
+    <a href="game/game.html">game</a>
+    <br><br> 
+    <h1>Home Page</h1>
+    <img src="images/photo.png" alt="photo">
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dog World – Scratch Page</title>
+    <!-- Link to your custom stylesheet -->
+    <link rel="stylesheet" href="scratch-styles.css">
+</head>
+<body>
+    <!-- On-page anchor target at the very top -->
+    <div id="top"></div>
+
+    <!-- Navigation back to professional-looking pages -->
+    <nav class="top-nav">
+        <a href="index.html" class="nav-link">← Back to Professional Site</a>
+        <!-- If you are a graduate student, this links to your extra page -->
+        <a href="grad-extra.html" class="nav-link">Graduate Extra Page</a>
+    </nav>
+
+    <!-- Header div -->
+    <header class="page-header">
+        <h1>Welcome to the World of Dogs</h1>
+        <p class="tagline">From tiny Chihuahuas to majestic Huskies – explore different kinds of dogs.</p>
+        <a href="#small-dogs" class="button-anchor">Jump to Small Dogs Section</a>
+    </header>
+
+    <!-- Main layout wrapper -->
+    <div class="layout-container">
+        <!-- Left/main content div -->
+        <div class="main-content">
+            <section>
+                <h2>Dog Size Categories (with Embedded List)</h2>
+                <p>
+                    Here is an ordered list of dog size categories. Inside each size, you’ll see an unordered list of example breeds.
+                </p>
+                <!-- Ordered list with unordered list embedded -->
+                <ol>
+                    <li>Small Dogs
+                        <ul>
+                            <li>Chihuahua</li>
+                            <li>Pomeranian</li>
+                            <li>Corgi</li>
+                        </ul>
+                    </li>
+                    <li>Medium Dogs
+                        <ul>
+                            <li>Beagle</li>
+                            <li>Border Collie</li>
+                            <li>Bull Terrier</li>
+                        </ul>
+                    </li>
+                    <li>Large Dogs
+                        <ul>
+                            <li>German Shepherd</li>
+                            <li>Golden Retriever</li>
+                            <li>Husky</li>
+                        </ul>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- On-page anchor section -->
+            <section id="small-dogs">
+                <h2>Small Dogs Spotlight</h2>
+                <p>
+                    Small dogs are perfect for apartment living and people who travel a lot. 
+                    They are portable, cute, and often have huge personalities.
+                </p>
+
+                <!-- Image not from Bootstrap theme (use your own file or a URL) -->
+                <figure class="dog-figure">
+                    <!-- Option 1: local image in your project folder -->
+                    <!-- <img src="images/corgi.jpg" alt="Cute Corgi lying on the grass"> -->
+
+                    <!-- Option 2: direct image URL (still counts as non-Bootstrap image) -->
+                    <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=800"
+                         alt="Cute Corgi lying on the grass">
+                    <figcaption>Corgis are famous for their short legs and big smiles.</figcaption>
+                </figure>
+            </section>
+
+            <section id="video-section">
+                <h2>Watch: Dogs Being Adorable</h2>
+                <p>
+                    Here is an embedded YouTube video. Replace <code>VIDEO_ID_HERE</code> 
+                    with the ID of your favorite dog video on YouTube.
+                </p>
+                <!-- Embedded YouTube video -->
+                <div class="video-wrapper">
+                    <iframe 
+                        src="https://www.youtube.com/embed/VIDEO_ID_HERE" 
+                        title="Cute Dogs Video"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+
+            <section id="tableau-section">
+                <h2>Interactive Tableau Visualization</h2>
+                <p>
+                    Below is an example of an embedded Tableau Public visualization. 
+                    You can replace it with any Tableau Public viz you like by changing the <code>name</code> parameter.
+                </p>
+
+                <!-- Tableau embed (live & interactive) -->
+                <div class="tableauPlaceholder" id="dogViz" style="position: relative;">
+                    <noscript>
+                        <a href="#">
+                            <img alt="Tableau Visualization"
+                                 src="https://public.tableau.com/static/images/Re/RegionalSampleWorkbook/Storms/1_rss.png"
+                                 style="border: none;">
+                        </a>
+                    </noscript>
+                    <object class="tableauViz" style="display:none;">
+                        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+                        <param name="embed_code_version" value="3" />
+                        <param name="site_root" value="" />
+                        <!-- Change 'RegionalSampleWorkbook/Storms' to another workbook/sheet if you prefer -->
+                        <param name="name" value="RegionalSampleWorkbook/Storms" />
+                        <param name="tabs" value="no" />
+                        <param name="toolbar" value="yes" />
+                        <param name="animate_transition" value="yes" />
+                        <param name="display_static_image" value="yes" />
+                        <param name="display_spinner" value="yes" />
+                        <param name="display_overlay" value="yes" />
+                        <param name="display_count" value="yes" />
+                    </object>
+                </div>
+                <script type="text/javascript">
+                    var divElement = document.getElementById('dogViz');
+                    var vizElement = divElement.getElementsByTagName('object')[0];
+                    vizElement.style.width = '100%';
+                    vizElement.style.height = (divElement.offsetWidth * 0.6) + 'px';
+                    var scriptElement = document.createElement('script');
+                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+                </script>
+            </section>
+        </div>
+
+        <!-- Sidebar div (another block-level area) -->
+        <aside class="sidebar">
+            <h3>Quick Facts About Dogs</h3>
+            <ul>
+                <li>Dogs can understand up to 250 words and gestures.</li>
+                <li>Some breeds are bred for herding, others for guarding or companionship.</li>
+                <li>Regular exercise is essential for a dog’s health.</li>
+            </ul>
+
+            <h3>Jump Around This Page</h3>
+            <ul>
+                <li><a href="#top">Back to Top</a></li>
+                <li><a href="#small-dogs">Small Dogs Spotlight</a></li>
+                <li><a href="#video-section">Dog Video</a></li>
+                <li><a href="#tableau-section">Tableau Viz</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <!-- Footer div -->
+    <footer class="page-footer">
+        <p>Scratch Page &mdash; Dog World &copy; 2025</p>
+    </footer>
+</body>
+</html>
+
+</body>
+
+</html>
